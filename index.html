@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Komal &amp; Iahitav — Wedding Invitation | 21 January 2027</title>
+  <meta name="description" content="You are warmly invited to celebrate the wedding of Komal and Iahitav on 21 January 2027 at Evaya Resort." />
+  <meta name="theme-color" content="#cbb0d6" />
+
+  <!-- Elegant Editorial, Script & Devanagari Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Noto+Serif+Devanagari:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="curtain-locked">
+  <!-- Desktop Ambient Background Canvas -->
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-glow ambient-glow-1"></div>
+    <div class="ambient-glow ambient-glow-2"></div>
+    <div class="ambient-shimmer"></div>
+  </div>
+
+  <!-- Centered Royal Mobile-First Portrait Showcase Container -->
+  <div class="invite-shell" id="inviteShell">
+
+    <!-- ============================================================
+         OPENING CURTAIN OVERLAY (Matches Demo Video 00:00 – 00:06)
+         ============================================================ -->
+    <section class="curtain-overlay" id="curtainOverlay" aria-label="Wedding Invitation Opening Curtain">
+      <!-- Translucent Organza Sheer Veil beneath Split Silk Curtain -->
+      <div class="organza-veil" id="organzaVeil" aria-hidden="true">
+        <div class="organza-gold-hem"></div>
+      </div>
+
+      <!-- Left Split Lavender Silk Curtain Panel -->
+      <div class="curtain-panel curtain-left" id="curtainLeft" aria-hidden="true">
+        <div class="curtain-art"></div>
+        <div class="curtain-weave-shade"></div>
+      </div>
+
+      <!-- Right Split Lavender Silk Curtain Panel -->
+      <div class="curtain-panel curtain-right" id="curtainRight" aria-hidden="true">
+        <div class="curtain-art"></div>
+        <div class="curtain-weave-shade"></div>
+      </div>
+
+      <!-- Subtle Gold Twinkling Sparkles Layer -->
+      <div class="sparkle-layer" id="curtainSparkles" aria-hidden="true"></div>
+
+      <!-- Curtain Center Typography Content (fades as curtain opens) -->
+      <div class="curtain-content" id="curtainContent">
+        <div class="curtain-header">
+          <!-- Minimal Ornate Gold Ganesha Emblem -->
+          <div class="ganesha-mark" aria-hidden="true">
+            <svg viewBox="0 0 80 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="goldEmblem1" x1="0" y1="0" x2="80" y2="76" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#f3d8b0"/>
+                  <stop offset="50%" stop-color="#b98956"/>
+                  <stop offset="100%" stop-color="#7c4e2a"/>
+                </linearGradient>
+              </defs>
+              <!-- Crown -->
+              <path d="M40 8 L45 18 L40 16 L35 18 Z" fill="url(#goldEmblem1)"/>
+              <circle cx="40" cy="6" r="2" fill="url(#goldEmblem1)"/>
+              <path d="M31 20 Q40 14 49 20" stroke="url(#goldEmblem1)" stroke-width="1.8" stroke-linecap="round"/>
+              <!-- Tilak -->
+              <path d="M40 22 L40 27" stroke="url(#goldEmblem1)" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="40" cy="29" r="1.4" fill="url(#goldEmblem1)"/>
+              <!-- Left & Right Ears -->
+              <path d="M28 24 C16 20 11 32 18 42 C22 47 28 45 30 39" stroke="url(#goldEmblem1)" stroke-width="1.9" stroke-linecap="round"/>
+              <path d="M52 24 C64 20 69 32 62 42 C58 47 52 45 50 39" stroke="url(#goldEmblem1)" stroke-width="1.9" stroke-linecap="round"/>
+              <!-- Head / Brows -->
+              <path d="M29 28 Q35 24 40 29 Q45 24 51 28" stroke="url(#goldEmblem1)" stroke-width="1.7" stroke-linecap="round"/>
+              <!-- Trunk curving gracefully -->
+              <path d="M38 33 C37 43 44 47 41 55 C39 60 32 60 30 55 C29 52 31 50 33 52" stroke="url(#goldEmblem1)" stroke-width="2.1" stroke-linecap="round"/>
+              <!-- Tusk -->
+              <path d="M45 41 C49 41 52 39 54 37" stroke="url(#goldEmblem1)" stroke-width="1.7" stroke-linecap="round"/>
+              <!-- Base Lotus Flourish -->
+              <path d="M23 63 Q40 70 57 63" stroke="url(#goldEmblem1)" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/>
+              <circle cx="20" cy="62" r="1.3" fill="url(#goldEmblem1)"/>
+              <circle cx="60" cy="62" r="1.3" fill="url(#goldEmblem1)"/>
+            </svg>
+          </div>
+          <p class="devanagari-title" data-bind="openingBlessing">शुभ विवाह</p>
+        </div>
+
+        <div class="curtain-names-block">
+          <h1 class="couple-lockup horizontal">
+            <span class="name-bride" data-bind="bride.firstName">Komal</span>
+            <span class="name-amp">&amp;</span>
+            <span class="name-groom" data-bind="groom.firstName">Iahitav</span>
+          </h1>
+          <div class="meta-line">
+            <span data-bind="date.display">21 January 2027</span>
+            <span class="meta-dot">•</span>
+            <a class="venue-inline-link" data-bind-href="venue.mapsUrl" href="https://maps.app.goo.gl/dU4oRgLRkdtnW5fC8?g_st=aw" target="_blank" rel="noopener noreferrer">
+              <span data-bind="venue.name">Evaya Resort</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Horizontal Satin Ribbon + Pearl Bead Swags + Interactive Bow -->
+        <div class="ribbon-stage" id="ribbonStage">
+          <!-- Left & Right Satin Ribbon Bands -->
+          <div class="satin-band satin-band-left" id="bandLeft" aria-hidden="true"></div>
+          <div class="satin-band satin-band-right" id="bandRight" aria-hidden="true"></div>
+
+          <!-- Pearl Bead Swags (Left & Right Draped Curves) -->
+          <svg class="pearl-swags" id="pearlSwags" viewBox="0 0 480 120" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <radialGradient id="pearlGrad" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#fffdfb"/>
+                <stop offset="45%" stop-color="#f5e6e0"/>
+                <stop offset="100%" stop-color="#bc9a8c"/>
+              </radialGradient>
+            </defs>
+            <!-- Generated pearl beads injected by JS along smooth catenary arcs -->
+            <g id="pearlGroup"></g>
+          </svg>
+
+          <!-- Interactive Pull/Tap Bow & Hanging Gold Jewel Charm -->
+          <button
+            type="button"
+            class="bow-trigger"
+            id="bowTrigger"
+            aria-label="Pull the pearls or tap the bow to open the wedding invitation"
+          >
+            <span class="bow-glow" aria-hidden="true"></span>
+            <img
+              src="assets/images/bow-plum.png"
+              alt="Deep plum satin bow with antique gold teardrop jewel"
+              class="bow-image"
+              id="bowImage"
+              draggable="false"
+            />
+            <!-- Subtle interactive sparkle ring cue over jewel charm -->
+            <span class="jewel-cue" aria-hidden="true"></span>
+          </button>
+
+          <p class="pull-prompt" id="pullPrompt">Pull the pearls</p>
+        </div>
+      </div>
+
+      <!-- Bottom-Right Skip Opening Button -->
+      <button type="button" class="skip-btn" id="skipOpeningBtn">Skip opening</button>
+    </section>
+
+    <!-- ============================================================
+         MAIN INVITATION SCROLLING EXPERIENCE
+         ============================================================ -->
+    <main class="invitation-main" id="invitationMain">
+
+      <!-- Floating Petals & Birds Canvas Layer -->
+      <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+
+      <!-- SECTION 1: HERO REVEAL (Matches Demo Video 00:06 – 00:10) -->
+      <section class="hero-section" id="hero">
+        <div class="hero-bg-wrap" aria-hidden="true">
+          <img
+            src="assets/images/hero-scene.jpg"
+            alt="Dreamy pastel floral mandap with bride and groom overlooking misty mountains"
+            class="hero-bg-img"
+          />
+          <div class="hero-sky-scrim"></div>
+        </div>
+
+        <!-- Delicate Animated Birds in the Misty Sky -->
+        <div class="birds-layer" aria-hidden="true">
+          <svg class="bird bird-1" viewBox="0 0 36 18"><path d="M2 12 Q10 2 18 10 Q26 2 34 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <svg class="bird bird-2" viewBox="0 0 36 18"><path d="M2 12 Q10 2 18 10 Q26 2 34 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <svg class="bird bird-3" viewBox="0 0 36 18"><path d="M2 12 Q10 2 18 10 Q26 2 34 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-blessing-row">
+            <span class="hero-blessing-text" data-bind="heroBlessing">॥ श्री गणेशाय नमः ॥</span>
+            <div class="ganesha-mark small" aria-hidden="true">
+              <svg viewBox="0 0 80 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M40 8 L45 18 L40 16 L35 18 Z" fill="#a87c54"/>
+                <circle cx="40" cy="6" r="2" fill="#a87c54"/>
+                <path d="M31 20 Q40 14 49 20" stroke="#a87c54" stroke-width="2" stroke-linecap="round"/>
+                <path d="M28 24 C16 20 11 32 18 42 C22 47 28 45 30 39" stroke="#a87c54" stroke-width="2.1" stroke-linecap="round"/>
+                <path d="M52 24 C64 20 69 32 62 42 C58 47 52 45 50 39" stroke="#a87c54" stroke-width="2.1" stroke-linecap="round"/>
+                <path d="M29 28 Q35 24 40 29 Q45 24 51 28" stroke="#a87c54" stroke-width="1.9" stroke-linecap="round"/>
+                <path d="M38 33 C37 43 44 47 41 55 C39 60 32 60 30 55" stroke="#a87c54" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M45 41 C49 41 52 39 54 37" stroke="#a87c54" stroke-width="1.9" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <h2 class="couple-lockup stacked">
+            <span class="name-bride" data-bind="bride.firstName">Komal</span>
+            <span class="name-amp">&amp;</span>
+            <span class="name-groom" data-bind="groom.firstName">Iahitav</span>
+          </h2>
+
+          <div class="meta-line hero-meta">
+            <span data-bind="date.display">21 January 2027</span>
+            <span class="meta-dot">•</span>
+            <a
+              class="venue-inline-link hero-venue-link"
+              data-bind-href="venue.mapsUrl"
+              href="https://maps.app.goo.gl/dU4oRgLRkdtnW5fC8?g_st=aw"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Open Evaya Resort in Google Maps"
+            >
+              <svg class="inline-pin-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" fill="currentColor"/>
+              </svg>
+              <span data-bind="venue.name">Evaya Resort</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: OUR INVITATION — UNFOLDING ROYAL CARD (Matches Demo Video 00:10 – 00:15) -->
+      <section class="section invitation-section" id="our-invitation">
+        <div class="section-heading reveal">
+          <span class="heading-sans">Our</span>
+          <span class="heading-italic">invitation</span>
+        </div>
+
+        <div class="folding-card-stage reveal" id="foldingCardStage" tabindex="0" role="button" aria-expanded="false" aria-label="Open or close our formal wedding invitation card">
+          <div class="folding-card-inner" id="foldingCardInner">
+            <!-- Royal Lilac Silk Unfolding Cover -->
+            <div class="card-cover-wrap" id="cardCoverWrap" aria-hidden="true">
+              <div class="card-cover-half card-cover-top">
+                <div class="cover-texture"></div>
+              </div>
+              <div class="card-cover-half card-cover-bottom">
+                <div class="cover-texture"></div>
+              </div>
+              <!-- Wax Seal Crest & Sweeping Satin Ribbon -->
+              <div class="cover-ribbon-bar" id="coverRibbonBar"></div>
+              <div class="wax-seal-btn" id="waxSealBtn">
+                <div class="wax-seal-ring">
+                  <svg viewBox="0 0 80 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M40 10 L44 19 L40 17 L36 19 Z" fill="#f3d8b0"/>
+                    <path d="M29 25 C18 22 14 33 20 42 C24 46 29 44 31 39" stroke="#f3d8b0" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M51 25 C62 22 66 33 60 42 C56 46 51 44 49 39" stroke="#f3d8b0" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M38 33 C37 42 43 46 41 53 C39 58 33 58 31 53" stroke="#f3d8b0" stroke-width="2.1" stroke-linecap="round"/>
+                    <path d="M45 40 C49 40 52 38 54 36" stroke="#f3d8b0" stroke-width="1.9" stroke-linecap="round"/>
+                  </svg>
+                </div>
+              </div>
+              <p class="card-tap-hint">Tap to open</p>
+            </div>
+
+            <!-- Formal Blush-Ivory Invitation Card Revealed Inside -->
+            <div class="formal-card" id="formalCard">
+              <div class="formal-card-border">
+                <div class="corner-flourish top-left" aria-hidden="true"></div>
+                <div class="corner-flourish top-right" aria-hidden="true"></div>
+                <div class="corner-flourish bottom-left" aria-hidden="true"></div>
+                <div class="corner-flourish bottom-right" aria-hidden="true"></div>
+
+                <p class="invite-greeting" data-bind="invitation.greeting">Dear family and friends,</p>
+                <p class="invite-body" data-bind="invitation.body">
+                  Come celebrate a magical day with us. We'd love your blessings as we take our seven steps together.
+                </p>
+
+                <div class="invite-couple-grid">
+                  <div class="invite-person">
+                    <span class="invite-name bride" data-bind="bride.firstName">Komal</span>
+                    <span class="invite-surname" data-bind="bride.lastName"></span>
+                    <span class="invite-sub" data-bind="bride.subtitle">The Bride</span>
+                  </div>
+                  <div class="invite-amp">&amp;</div>
+                  <div class="invite-person">
+                    <span class="invite-name groom" data-bind="groom.firstName">Iahitav</span>
+                    <span class="invite-surname" data-bind="groom.lastName"></span>
+                    <span class="invite-sub" data-bind="groom.subtitle">The Groom</span>
+                  </div>
+                </div>
+
+                <div class="invite-date-venue">
+                  <p class="invite-date-line" data-bind="date.display">21 January 2027</p>
+                  <a
+                    class="invite-venue-chip"
+                    data-bind-href="venue.mapsUrl"
+                    href="https://maps.app.goo.gl/dU4oRgLRkdtnW5fC8?g_st=aw"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg class="inline-pin-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" fill="currentColor"/>
+                    </svg>
+                    <span data-bind="venue.name">Evaya Resort</span>
+                  </a>
+                </div>
+
+                <div class="invite-signoff">
+                  <span data-bind="invitation.closingLead">With love,</span>
+                  <strong data-bind="invitation.closingFrom">Both our families</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: SAVE THE DATE — ARCH CALENDAR (Matches Demo Video 00:15 – 00:24) -->
+      <section class="section calendar-section" id="save-the-date">
+        <!-- Full-Width Embroidered Floral Banner Strip -->
+        <div class="floral-banner-strip" aria-hidden="true">
+          <img src="assets/images/floral-banner.jpg" alt="" />
+        </div>
+
+        <div class="calendar-content-wrap">
+          <div class="section-heading reveal">
+            <span class="heading-sans">Save the</span>
+            <span class="heading-italic">date</span>
+          </div>
+
+          <div class="arch-calendar-card reveal" id="calendarCard">
+            <!-- Deep Plum Monogram Wax Seal on Arch Apex -->
+            <div class="arch-seal" aria-hidden="true">
+              <span class="arch-seal-inner" id="monogramText">K &amp; I</span>
+            </div>
+
+            <div class="arch-inner-frame">
+              <h3 class="cal-month-title" id="calMonthTitle">January 2027</h3>
+
+              <div class="cal-weekdays" aria-hidden="true">
+                <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+              </div>
+
+              <!-- Calendar Dates Grid with Gliding Hand-Drawn Heart Marker -->
+              <div class="cal-grid-wrap" id="calGridWrap">
+                <div class="cal-grid" id="calGrid" role="grid" aria-label="January 2027 calendar"></div>
+                <svg class="cal-heart-marker" id="calHeartMarker" viewBox="0 0 44 42" aria-hidden="true">
+                  <path d="M22 36 C11 28 5 21 5 13.5 C5 8 9.5 4.5 14.5 4.5 C18 4.5 20.5 6.5 22 9.5 C23.5 6.5 26 4.5 29.5 4.5 C34.5 4.5 39 8 39 13.5 C39 21 33 28 22 36 Z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+
+              <p class="cal-selected-caption" id="calSelectedCaption">Thursday 21 January</p>
+            </div>
+          </div>
+
+          <div class="calendar-actions reveal">
+            <button type="button" class="pill-action-btn" id="addToCalendarBtn">
+              <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true">
+                <path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z" fill="currentColor"/>
+              </svg>
+              <span>Add to calendar</span>
+            </button>
+            <a
+              class="subtle-text-link"
+              id="googleCalendarLink"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Open in Google Calendar</a>
+          </div>
+
+          <!-- Live Elegant Countdown to 21 January 2027 -->
+          <div class="countdown-box reveal" id="countdownBox" aria-label="Countdown to the wedding">
+            <div class="cd-unit"><span class="cd-num" id="cdDays">00</span><span class="cd-lbl">Days</span></div>
+            <span class="cd-sep">:</span>
+            <div class="cd-unit"><span class="cd-num" id="cdHours">00</span><span class="cd-lbl">Hours</span></div>
+            <span class="cd-sep">:</span>
+            <div class="cd-unit"><span class="cd-num" id="cdMins">00</span><span class="cd-lbl">Mins</span></div>
+            <span class="cd-sep">:</span>
+            <div class="cd-unit"><span class="cd-num" id="cdSecs">00</span><span class="cd-lbl">Secs</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: VENUE — CLICKABLE EVAYA RESORT (Cohesive Continuation) -->
+      <section class="section venue-section" id="venue">
+        <div class="section-heading reveal">
+          <span class="heading-sans">The</span>
+          <span class="heading-italic">venue</span>
+        </div>
+
+        <a
+          class="venue-card reveal"
+          data-bind-href="venue.mapsUrl"
+          href="https://maps.app.goo.gl/dU4oRgLRkdtnW5fC8?g_st=aw"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open Evaya Resort location in Google Maps"
+        >
+          <div class="venue-img-frame">
+            <img
+              src="assets/images/venue-resort.jpg"
+              alt="Evaya Resort pastel floral wedding pavilion"
+              class="venue-img"
+            />
+            <span class="venue-map-badge">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" fill="currentColor"/>
+              </svg>
+              Google Maps
+            </span>
+          </div>
+          <div class="venue-card-body">
+            <h3 class="venue-name-large" data-bind="venue.name">Evaya Resort</h3>
+            <p class="venue-tagline" data-bind="venue.tagline">Join us amidst warmth, florals &amp; timeless celebration</p>
+            <p class="venue-date-chip">
+              <span data-bind="date.fullDisplay">Thursday 21 January</span>
+              <span>•</span>
+              <span data-bind="date.year">2027</span>
+            </p>
+            <span class="venue-cta-pill">
+              <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" fill="currentColor"/>
+              </svg>
+              Tap to open in Google Maps
+            </span>
+          </div>
+        </a>
+
+        <!-- Elegant Closing Footer -->
+        <footer class="closing-footer reveal">
+          <div class="footer-divider" aria-hidden="true"><span>✦</span></div>
+          <p class="footer-blessing" data-bind="heroBlessing">॥ श्री गणेशाय नमः ॥</p>
+          <p class="footer-couple">
+            <span data-bind="bride.firstName">Komal</span>
+            <span class="footer-amp">&amp;</span>
+            <span data-bind="groom.firstName">Iahitav</span>
+          </p>
+          <p class="footer-meta">
+            <span data-bind="date.display">21 January 2027</span>
+            <span>•</span>
+            <a
+              class="venue-inline-link"
+              data-bind-href="venue.mapsUrl"
+              href="https://maps.app.goo.gl/dU4oRgLRkdtnW5fC8?g_st=aw"
+              target="_blank"
+              rel="noopener noreferrer"
+            ><span data-bind="venue.name">Evaya Resort</span></a>
+          </p>
+          <p class="footer-note">We can't wait to celebrate with you</p>
+        </footer>
+      </section>
+
+    </main>
+
+    <!-- ============================================================
+         FLOATING BOTTOM CONTROLS (Matches Demo Video 00:09 – 00:24)
+         ============================================================ -->
+    <nav class="floating-controls" id="floatingControls" aria-label="Invitation controls">
+      <button type="button" class="fab-circle" id="musicToggleBtn" aria-label="Toggle wedding music" aria-pressed="false" title="Play / Pause Music">
+        <svg class="icon-music-on" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3v10.55A4 4 0 1014 17V7h4V3h-6z" fill="currentColor"/>
+        </svg>
+        <svg class="icon-music-off" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4.27 3L3 4.27l9 9v.28A4 4 0 1014 17v-1.73l5.73 5.73L21 19.73 4.27 3zM14 7h4V3h-6v5.18l2 2V7z" fill="currentColor"/>
+        </svg>
+      </button>
+
+      <a href="#our-invitation" class="fab-pill" id="scrollCtaBtn">
+        <span>Our invitation</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" fill="currentColor"/>
+        </svg>
+      </a>
+
+      <button type="button" class="fab-circle" id="replayBtn" aria-label="Replay opening curtain" title="Replay Opening">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z" fill="currentColor"/>
+        </svg>
+      </button>
+
+      <button type="button" class="fab-circle hidden" id="menuBtn" aria-label="Open invitation menu" title="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 7h16v1.8H4V7zm0 4.1h16v1.8H4v-1.8zm0 4.1h16V17H4v-1.8z" fill="currentColor"/>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Slide-Up Quick Navigation Sheet -->
+    <div class="nav-sheet-backdrop" id="navSheetBackdrop" aria-hidden="true"></div>
+    <aside class="nav-sheet" id="navSheet" aria-label="Quick navigation" aria-hidden="true">
+      <div class="nav-sheet-handle"></div>
+      <p class="nav-sheet-title">Komal &amp; Iahitav</p>
+      <ul class="nav-sheet-links">
+        <li><button type="button" data-action="replay">Replay Opening Curtain</button></li>
+        <li><a href="#hero" data-close-sheet>Hero &amp; Blessings</a></li>
+        <li><a href="#our-invitation" data-close-sheet>Our Invitation</a></li>
+        <li><a href="#save-the-date" data-close-sheet>Save the Date (Calendar)</a></li>
+        <li><a href="#venue" data-close-sheet>Venue — Evaya Resort</a></li>
+        <li>
+          <a
+            class="sheet-map-link"
+            data-bind-href="venue.mapsUrl"
+            href="https://maps.app.goo.gl/dU4oRgLRkdtnW5fC8?g_st=aw"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Open Evaya Resort in Google Maps ↗</a>
+        </li>
+      </ul>
+      <button type="button" class="nav-sheet-close" id="navSheetClose">Close</button>
+    </aside>
+
+    <!-- Optional Custom Audio File Hook (leave blank in config.js to use built-in melody) -->
+    <audio id="bgAudio" loop preload="none"></audio>
+
+    <!-- Toast feedback (e.g. Calendar Downloaded) -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
